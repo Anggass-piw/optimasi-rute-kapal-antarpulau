@@ -1,0 +1,13 @@
+port,island,lat,lon,demand_teu
+Belawan,Sumatera,3.78,98.68,12000
+Batam,Sumatera,1.12,104.03,15000
+Tanjung Priok,Jawa,-6.1,106.88,42000
+Tanjung Perak,Jawa,-7.2,112.73,28000
+Makassar,Sulawesi,-5.13,119.4,21000
+Balikpapan,Kalimantan,-1.27,116.83,18000
+Banjarmasin,Kalimantan,-3.43,114.56,9000
+Bitung,Sulawesi,1.44,125.19,6500
+Ambon,Maluku,-3.7,128.18,5200
+Jayapura,Papua,-2.53,140.72,4800
+Kupang,NTT,-10.16,123.61,3500
+Benoa,Bali,-8.75,115.21,7000

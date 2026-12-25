@@ -1,0 +1,67 @@
+from,to,distance_km
+Belawan,Batam,783.3
+Belawan,Tanjung Priok,1683.7
+Belawan,Tanjung Perak,2336.8
+Belawan,Makassar,2956.7
+Belawan,Balikpapan,2470.6
+Belawan,Banjarmasin,2287.1
+Belawan,Bitung,3488.0
+Belawan,Ambon,3990.5
+Belawan,Jayapura,5574.7
+Belawan,Kupang,3736.1
+Belawan,Benoa,2716.5
+Batam,Tanjung Priok,1018.3
+Batam,Tanjung Perak,1577.6
+Batam,Makassar,2175.0
+Batam,Balikpapan,1708.4
+Batam,Banjarmasin,1504.5
+Batam,Bitung,2776.0
+Batam,Ambon,3229.5
+Batam,Jayapura,4836.7
+Batam,Kupang,2954.3
+Batam,Benoa,1953.0
+Tanjung Priok,Tanjung Perak,775.9
+Tanjung Priok,Makassar,1639.8
+Tanjung Priok,Balikpapan,1448.4
+Tanjung Priok,Banjarmasin,1063.5
+Tanjung Priok,Bitung,2594.7
+Tanjung Priok,Ambon,2802.0
+Tanjung Priok,Jayapura,4451.2
+Tanjung Priok,Kupang,2236.8
+Tanjung Priok,Benoa,1138.1
+Tanjung Perak,Makassar,911.5
+Tanjung Perak,Balikpapan,945.0
+Tanjung Perak,Banjarmasin,549.4
+Tanjung Perak,Bitung,1986.5
+Tanjung Perak,Ambon,2069.3
+Tanjung Perak,Jayapura,3709.0
+Tanjung Perak,Kupang,1463.5
+Tanjung Perak,Benoa,381.1
+Makassar,Balikpapan,608.1
+Makassar,Banjarmasin,671.4
+Makassar,Bitung,1148.5
+Makassar,Ambon,1163.8
+Makassar,Jayapura,2811.6
+Makassar,Kupang,857.4
+Makassar,Benoa,723.4
+Balikpapan,Banjarmasin,410.9
+Balikpapan,Bitung,1153.0
+Balikpapan,Ambon,1521.5
+Balikpapan,Jayapura,3137.2
+Balikpapan,Kupang,1463.7
+Balikpapan,Benoa,1004.0
+Banjarmasin,Bitung,1533.6
+Banjarmasin,Ambon,1784.0
+Banjarmasin,Jayapura,3429.7
+Banjarmasin,Kupang,1472.5
+Banjarmasin,Benoa,703.2
+Bitung,Ambon,780.1
+Bitung,Jayapura,2102.7
+Bitung,Kupang,1536.0
+Bitung,Benoa,1868.4
+Ambon,Jayapura,1650.1
+Ambon,Kupang,1035.6
+Ambon,Benoa,1816.3
+Jayapura,Kupang,2443.9
+Jayapura,Benoa,3427.6
+Kupang,Benoa,1102.8
